@@ -1,0 +1,6 @@
+Command	What it does
+git fetch	Downloads changes; doesn't merge
+git pull	Downloads and integrates changes
+git fetch + git merge	Equivalent to the default fetch-and-merge behaviour of git pull
+
+My recommendation: Use git fetch when you first want to check what others have changed. Use git pull when you're ready to bring those changes into your local branch.
